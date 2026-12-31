@@ -4,16 +4,16 @@ Bu depo TvCube Windows kurulum dosyalarını, SHA-256 doğrulama değerlerini, o
 
 ## Son sürüm
 
-- [TvCube 0.5.0 kurulum dosyası](https://github.com/msdemir79/tvcube-releases/releases/download/v0.5.0/TvCube-Kurulum-0.5.0.exe)
-- [TvCube 0.5.0 SHA-256 doğrulama dosyası](https://github.com/msdemir79/tvcube-releases/releases/download/v0.5.0/SHA256SUMS.txt)
+- [TvCube 0.5.1 kurulum dosyası](https://github.com/msdemir79/tvcube-releases/releases/download/v0.5.1/TvCube-Kurulum-0.5.1.exe)
+- [TvCube 0.5.1 SHA-256 doğrulama dosyası](https://github.com/msdemir79/tvcube-releases/releases/download/v0.5.1/SHA256SUMS.txt)
 - [Tüm sürümler](https://github.com/msdemir79/tvcube-releases/releases)
 
-0.5.0 yeni tvcube küp logosuyla gelir. Program rehberi altyapısı hazırdır; lisanslı program verisi yayınlanana kadar rehber veri göstermez.
+0.5.1, lisanslı yerel EPG JSON dosyası içe aktarmayı ekler. 0.5.0'ın tüm özellikleri ve yeni tvcube logosu korunur. 41 kanalı kapsayan resmî/lisanslı program verisi henüz yayınlanmadı; rehber veri yok durumunu gösterir.
 
 ## Veri akışları
 
 - `channels.json`: Uygulamanın güvenli kanal listesi akışı. Uygulama bu dosyayı HTTPS ile alır, tüm alanları doğrular ve yalnızca `catalogVersion` yükseldiğinde uygular. Kullanıcıların kendi düzenlediği veya içe aktardığı listeler korunur.
-- `epg.json`: Lisanslı program rehberi akışı için ayrılmış adres. 0.5.0'da lisanslı veri bulunmadığı için boştur; açıkça izin verilen bir kaynaktan normalize program verisi sağlandığında buraya yayımlanacaktır.
+- `epg.json`: Lisanslı program rehberi akışı için ayrılmış adres. Lisanslı veri bulunmadığı için boştur; lisanslı sağlayıcıdan normalize program verisi sağlandığında buraya yayımlanacaktır. Lisanslı bir dosya uygulamadaki **Program rehberi → Lisanslı dosya içe aktar** düğmesiyle yerelden de yüklenebilir.
 - [Gizlilik Politikası](PRIVACY.md)
 
 Kurulum dosyaları dijital imzalı değildir; Windows SmartScreen uyarı gösterebilir. Dosyayı yalnızca güvendiğiniz bu sürüm akışından indirin.

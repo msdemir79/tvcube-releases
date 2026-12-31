@@ -1,6 +1,6 @@
 # TvCube Gizlilik Politikası
 
-**Yürürlük tarihi:** 31 Aralık 2026  
+**Yürürlük tarihi:** 31 Aralık 2026
 **Geçerli olduğu ürün:** TvCube — Windows uygulaması (Microsoft Store sürümü)  
 **İletişim:** msdemir@outlook.com
 
@@ -48,7 +48,7 @@ Bu politikayla ilgili sorularınız için: **msdemir@outlook.com**
 
 ## Privacy Policy (English summary)
 
-**Effective date:** 31 December 2026  
+**Effective date:** 31 December 2026
 **Product:** TvCube for Windows (Microsoft Store version)  
 **Contact:** msdemir@outlook.com
 

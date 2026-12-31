@@ -1,6 +1,6 @@
 # TvCube Gizlilik Politikası
 
-**Yürürlük tarihi:** 30 Aralık 2026  
+**Yürürlük tarihi:** 31 Aralık 2026  
 **Geçerli olduğu ürün:** TvCube — Windows uygulaması (Microsoft Store sürümü)  
 **İletişim:** msdemir@outlook.com
 
@@ -14,11 +14,15 @@ Sigara, alkol, kumar gibi yaş sınırlı ürünlerin satışını yapmıyor; uy
 
 ## Cihazınızda saklanan bilgiler
 
-Favori kanallarınız, son izlediğiniz kanal, ses düzeyi ve sessizlik tercihiniz cihazınızın uygulama veri klasöründe (örneğin `%APPDATA%\TvCube`) yerel bir JSON dosyasında saklanır. Kanal listeniz de cihazınızda saklanır. Bu bilgiler geliştiriciye gönderilmez; tarafımızca erişilemez ve satılmaz. Yerel verileri silmek için uygulama veri klasörünüzdeki dosyaları silebilir veya uygulamayı kaldırabilirsiniz. Windows, kaldırma sonrasında bazı uygulama verilerini geride bırakabilir.
+Favori kanallarınız, son izlediğiniz kanal, son izlenenler, ses düzeyi ve sessizlik tercihiniz, dil seçiminiz, kalite/tampon ayarlarınız, sistem tepsisi tercihiniz ve telefon kumandası ayarı cihazınızın uygulama veri klasöründe (örneğin `%APPDATA%\TvCube`) yerel JSON dosyalarında saklanır. Kanal listeniz, kanal listesi yedekleri, program rehberi önbelleği ve kurduğunuz program hatırlatıcıları da cihazınızda saklanır. Telefon kumandası için eşleştirme anahtarı yalnızca uygulama açıkken ve kumanda açıkken bellekte tutulur; her açılışta yenilenir. Bu bilgiler geliştiriciye gönderilmez; tarafımızca erişilemez ve satılmaz. Yerel verileri silmek için uygulama veri klasörünüzdeki dosyaları silebilir veya uygulamayı kaldırabilirsiniz. Windows, kaldırma sonrasında bazı uygulama verilerini geride bırakabilir.
 
 ## Ağ bağlantıları ve üçüncü taraflar
 
 Canlı yayını oynatmak için TvCube, seçtiğiniz kanalın resmî yayın sunucularına, resmî token servislerine veya resmî YouTube kanalına bağlanır. Bu bağlantılar sırasında ilgili yayıncı veya CDN sağlayıcısı; IP adresiniz, cihaz ve tarayıcı bilgileri, kabaca bölgeniz ve oynatma istekleriniz gibi teknik verileri kendi gizlilik politikalarına göre işleyebilir. Bu üçüncü taraf sitelerin ve hizmetlerin veri uygulamalarından TvCube sorumlu değildir.
+
+Kanal listesinin otomatik güncellenmesi ve lisanslı program rehberi akışı için uygulama, herkese açık `msdemir79/tvcube-releases` GitHub deposundaki `channels.json` ve `epg.json` dosyalarını HTTPS ile alır. Bu isteklerde GitHub; IP adresiniz ve kullanıcı aracısı gibi standart bağlantı verilerini GitHub'ın gizlilik politikası kapsamında işleyebilir. Program rehberi akışı 0.5.0'da boştur; lisanslı veri kaynağı sağlandığında aynı adresten alınır. Bu isteklerde kişisel veri gönderilmez.
+
+Telefonla uzaktan kumanda özelliği varsayılan olarak kapalıdır. Kullanıcı Ayarlar'dan açtığında uygulama, aynı yerel Wi-Fi ağındaki cihazların erişebileceği rastgele portlu bir HTTP sunucusu çalıştırır. Telefon tarayıcısı kumanda sayfasını bu sunucudan alır; komutlar aynı yerel ağda iletilir. Bu özellik bir bulut hizmeti kullanmaz ve tarafımıza veri göndermez. Yerel ağdaki başka cihazlar telefon sayfasına ve komut trafiğine erişebilir; bu nedenle özellik yalnızca güvenilir Wi-Fi ağlarında kullanılmalıdır. Sunucu yalnızca uygulama açıkken ve kullanıcı tarafından etkinleştirildiğinde dinler.
 
 Resmî YouTube kanalları, YouTube'un resmî IFrame oynatıcısı içinde oynatılır. Bu durumda Google ve YouTube; IP adresi, cihaz/tarayıcı bilgileri, çerezler ve oynatma etkileşimleri gibi verileri Google'ın gizlilik politikası kapsamında işleyebilir (https://policies.google.com/privacy).
 
@@ -44,12 +48,16 @@ Bu politikayla ilgili sorularınız için: **msdemir@outlook.com**
 
 ## Privacy Policy (English summary)
 
-**Effective date:** 30 December 2026  
+**Effective date:** 31 December 2026  
 **Product:** TvCube for Windows (Microsoft Store version)  
 **Contact:** msdemir@outlook.com
 
-TvCube is a Windows desktop application that plays official live TV streams. We do not collect your name, email address, phone number, precise location, contacts, camera or microphone data, and we do not provide accounts, analytics, advertising or crash reporting. Your favorites, last channel, volume and mute preferences are stored only on your device in the application data folder and are not sent to the developer.
+TvCube is a Windows desktop application that plays official live TV streams. We do not collect your name, email address, phone number, precise location, contacts, camera or microphone data, and we do not provide accounts, analytics, advertising or crash reporting. Your favorites, last channel, recently watched channels, volume and mute preferences, language, quality/buffer settings, tray preference, phone remote setting, channel list backups, TV guide cache and reminders are stored only on your device in the application data folder and are not sent to the developer. The phone remote pairing key is kept in memory only while the remote is enabled and is renewed whenever it is enabled.
 
 To play a live stream, TvCube connects to the selected broadcaster's official HLS servers, official token services or official YouTube channel. Those providers may process technical data such as your IP address, device/browser information (user agent), approximate region and playback requests under their own privacy policies. For channels using the official YouTube IFrame Player, Google/YouTube may process data including IP address, device/browser information, cookies and playback interactions under the Google Privacy Policy (https://policies.google.com/privacy). The "Open official site" button opens the relevant broadcaster website in your default browser; that site's privacy policy applies.
 
-The Microsoft Store version receives updates through Microsoft Store and does not use the GitHub-based update check. We do not sell or rent personal information. The app has no account system or user-to-user communication features and does not knowingly collect personal information from children under 13. Questions about this policy may be sent to msdemir@outlook.com.
+For automatic channel list updates and the licensed TV guide feed, the app downloads `channels.json` and `epg.json` over HTTPS from the public `msdemir79/tvcube-releases` GitHub repository. GitHub may process standard connection data such as your IP address and user agent under its privacy policy. No personal information is sent with those requests. The TV guide feed is empty in 0.5.0 until a licensed source is supplied.
+
+Phone remote control is disabled by default. When enabled from Settings, the app starts a random-port HTTP server that is reachable from devices on the same local Wi-Fi network. A phone browser loads the remote page from that server and sends commands over the same local network. The feature does not use a cloud service or send data to the developer. Other devices on the local network may be able to reach the phone page and command traffic, so the feature should only be used on a trusted Wi-Fi network. The server listens only while the app is running and the user has enabled the feature.
+
+The Microsoft Store version receives updates through Microsoft Store and does not use the GitHub-based update check. It still retrieves the channel and TV guide data feeds described above. We do not sell or rent personal information. The app has no account system or user-to-user communication features and does not knowingly collect personal information from children under 13. Questions about this policy may be sent to msdemir@outlook.com.
